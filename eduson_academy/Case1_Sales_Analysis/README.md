@@ -1,4 +1,4 @@
-# Case 1: Анализ продаж магазина товаров для дома
+# Анализ продаж магазина товаров для дома
 
 **Ссылка на файл:** [Скачать sales_analysis.xlsx](sales_analysis.xlsx)  
 **Ссылка на презентацию:** [Скачать case1_presentation.pdf](case1_presentation.pdf)
