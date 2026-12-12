@@ -1,7 +1,7 @@
 # ABC-анализ отдела продаж
 
-**Ссылка на файл:** [Скачать Case2_ABC_Analysis.xlsx](ABC_analysis.xlsx)  
-**Ссылка на презентацию:** [Скачать Case2_Presentation.pdf](case2_presentation.pdf)
+**Ссылка на файл:** [Скачать ABC_analysis.xlsx](ABC_analysis.xlsx)  
+**Ссылка на презентацию:** [Скачать case2_presentation.pdf](case2_presentation.pdf)
 
 **Контекст:** Учебный кейс (Eduson Academy), моделирующий задачу анализа эффективности отдела продаж (32 менеджера, 3 филиала).  
 **Источник данных:** Сырые данные о продажах, звонках, встречах и итогах по филиалам.
