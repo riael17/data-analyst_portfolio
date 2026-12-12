@@ -51,4 +51,4 @@
 <img src="screenshots/03_abc.png" width="49%" /> <img src="screenshots/04_kpi.png" width="49%" />
 
 ### Итоговый дашборд
-<img src="screenshots/05_dashboard.png" width="100%" />г
+<img src="screenshots/05_dashboard.png" width="100%" />
