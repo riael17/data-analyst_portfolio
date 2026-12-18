@@ -69,13 +69,13 @@
 
 ---
 
-## Сертификаты
+# Сертификаты
 
 - **Data Analytics** — Eduson Academy *(в процессе обучения, ожидаемое завершение: 2027)*
 
 ---
 
-## Контакты
+# Контакты
 
 - **Telegram:** [@твой_ник](https://t.me/твой_ник)
 - **Email:** [твой_email@example.com](mailto:твой_email@example.com)
