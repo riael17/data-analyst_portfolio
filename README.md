@@ -1,11 +1,9 @@
 # Портфолио | Аналитика данных
 
----
-
 - [About Me](#about-Me)
 - [Projects](#projects)
-- [Certificates](#сertificates)
-- [Contacts](#сontacts)
+- [Certificates](#Certificates)
+- [Contacts](#Contacts)
 
 ---
 
