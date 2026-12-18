@@ -1,6 +1,6 @@
 # Портфолио | Аналитика данных
 
-## Содержание
+---
 
 - [About Me](#about-Me)
 - [Projects](#projects)
@@ -71,7 +71,7 @@
 
 ## Certificates
 
-- **Data Analytics** — Eduson Academy *(в процессе обучения, ожидаемое завершение: 2027)*
+- **Data Analytics** | Eduson Academy | 2026–2027 *(обучение продолжается)*
 
 ---
 
